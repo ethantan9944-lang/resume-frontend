@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"e:/resume-builder\" log --follow --oneline -- nul)",
+      "Bash(git -C \"e:/resume-builder\" status --short -- nul)"
+    ]
+  }
+}
