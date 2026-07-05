@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+  html,
+  body {
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: #f5f5f5;
+    color: #000000;
+    line-height: 1.6;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hidden {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-visible {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+  }
+
+  .scrollbar-visible::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .scrollbar-visible::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-visible::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 9999px;
+  }
+
+  .scrollbar-visible::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.28);
+  }
+
+  .scrollbar-amber {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(251, 191, 36, 0.4) rgba(251, 191, 36, 0.08);
+  }
+
+  .scrollbar-amber::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .scrollbar-amber::-webkit-scrollbar-track {
+    margin: 2px 0;
+    background: rgba(251, 191, 36, 0.06);
+    border-radius: 9999px;
+  }
+
+  .scrollbar-amber::-webkit-scrollbar-thumb {
+    background: rgba(251, 191, 36, 0.35);
+    border: 1px solid rgba(251, 191, 36, 0.15);
+    border-radius: 9999px;
+  }
+
+  .scrollbar-amber::-webkit-scrollbar-thumb:hover {
+    background: rgba(251, 191, 36, 0.55);
+  }
+
+  .scrollbar-dark {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(99, 102, 241, 0.35) transparent;
+    overscroll-behavior: contain;
+  }
+
+  .scrollbar-dark::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-dark::-webkit-scrollbar-track {
+    background: transparent;
+    margin: 2px 0;
+  }
+
+  .scrollbar-dark::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.3);
+    border: 1px solid rgba(99, 102, 241, 0.12);
+    border-radius: 9999px;
+  }
+
+  .scrollbar-dark::-webkit-scrollbar-thumb:hover {
+    background: rgba(129, 140, 248, 0.5);
+  }
+
+  .scrollbar-dark::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  .gradient-card {
+    position: relative;
+    isolation: isolate;
+    border: none;
+    box-shadow: 0 0 24px rgba(34, 211, 238, 0.04);
+  }
+
+  .gradient-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      145deg,
+      rgba(34, 211, 238, 0.7) 0%,
+      rgba(99, 102, 241, 0.12) 28%,
+      rgba(139, 92, 246, 0.22) 52%,
+      rgba(99, 102, 241, 0.1) 76%,
+      rgba(34, 211, 238, 0.5) 100%
+    );
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+}
